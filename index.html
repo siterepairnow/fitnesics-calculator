@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fat Loss Macro Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Fat Loss Macro Calculator</h1>
+
+        <div class="card">
+
+            <label for="weight">Body Weight (lbs)</label>
+            <input
+                type="number"
+                id="weight"
+                placeholder="Enter your weight"
+            >
+
+            <div class="button-group">
+                <button onclick="calculateMacros()">
+                    Calculate
+                </button>
+
+                <button class="reset-btn" onclick="resetCalculator()">
+                    Reset
+                </button>
+            </div>
+
+            <div id="results" class="results hidden">
+
+                <div class="result-item">
+                    <span>Calories</span>
+                    <strong id="calories"></strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Protein (g)</span>
+                    <strong id="protein"></strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Fat (g)</span>
+                    <strong id="fat"></strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Carbs (g)</span>
+                    <strong id="carbs"></strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
