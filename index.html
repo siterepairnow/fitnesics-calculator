@@ -8,13 +8,12 @@
 </head>
 <body>
 
-    <div class="container">
-
+    <main class="container">
         <h1>Fat Loss Macro Calculator</h1>
 
-        <div class="card">
-
+        <section class="card">
             <label for="weight">Body Weight (lbs)</label>
+
             <input
                 type="number"
                 id="weight"
@@ -22,16 +21,17 @@
             >
 
             <div class="button-group">
-                <button onclick="calculateMacros()">
-                    Calculate
-                </button>
-
-                <button class="reset-btn" onclick="resetCalculator()">
-                    Reset
-                </button>
+                <button onclick="calculateMacros()">Calculate</button>
+                <button class="reset-btn" onclick="resetCalculator()">Reset</button>
             </div>
 
             <div id="results" class="results hidden">
+                <h2>Your Daily Fat Loss Target</h2>
+
+                <p class="summary-text">
+                    Your food for the day should total close to these numbers.
+                    You do not need to be perfect, but you should be consistent.
+                </p>
 
                 <div class="result-item">
                     <span>Calories</span>
@@ -39,25 +39,95 @@
                 </div>
 
                 <div class="result-item">
-                    <span>Protein (g)</span>
+                    <span>Protein</span>
                     <strong id="protein"></strong>
                 </div>
 
                 <div class="result-item">
-                    <span>Fat (g)</span>
+                    <span>Fat</span>
                     <strong id="fat"></strong>
                 </div>
 
                 <div class="result-item">
-                    <span>Carbs (g)</span>
+                    <span>Carbs</span>
                     <strong id="carbs"></strong>
                 </div>
+            </div>
+        </section>
 
+        <section id="foodPlan" class="card food-card hidden">
+            <h2>What This Could Look Like</h2>
+
+            <p class="summary-text">
+                This is only an example day. You can swap foods as long as the daily totals stay close.
+            </p>
+
+            <div class="meal">
+                <h3>Breakfast</h3>
+                <ul>
+                    <li>4 eggs</li>
+                    <li>1 cup egg whites</li>
+                    <li>2 slices toast</li>
+                    <li>1 banana</li>
+                </ul>
             </div>
 
-        </div>
+            <div class="meal">
+                <h3>Lunch</h3>
+                <ul>
+                    <li>8 oz chicken breast</li>
+                    <li>2 cups cooked rice</li>
+                    <li>1 cup vegetables</li>
+                    <li>1 tbsp olive oil or avocado</li>
+                </ul>
+            </div>
 
-    </div>
+            <div class="meal">
+                <h3>Snack</h3>
+                <ul>
+                    <li>1 protein shake</li>
+                    <li>1 cup Greek yogurt</li>
+                    <li>1 serving fruit</li>
+                </ul>
+            </div>
+
+            <div class="meal">
+                <h3>Dinner</h3>
+                <ul>
+                    <li>8 oz lean beef, turkey, or chicken</li>
+                    <li>1 large potato or 2 cups rice</li>
+                    <li>1 cup vegetables</li>
+                    <li>Small serving of guacamole or avocado</li>
+                </ul>
+            </div>
+
+            <div class="grocery-list">
+                <h2>Simple Grocery List</h2>
+
+                <ul>
+                    <li>Eggs</li>
+                    <li>Egg whites</li>
+                    <li>Chicken breast</li>
+                    <li>Lean beef or ground turkey</li>
+                    <li>Protein powder</li>
+                    <li>Greek yogurt</li>
+                    <li>Rice or potatoes</li>
+                    <li>Bread or oats</li>
+                    <li>Bananas or fruit</li>
+                    <li>Vegetables</li>
+                    <li>Avocado, guacamole, or olive oil</li>
+                </ul>
+            </div>
+
+            <div class="action-box">
+                <h2>Next Action</h2>
+                <p>
+                    Buy these foods, eat something close to this for 7 days,
+                    weigh yourself each morning, and adjust only if your weekly average is not moving.
+                </p>
+            </div>
+        </section>
+    </main>
 
     <script src="script.js"></script>
 
